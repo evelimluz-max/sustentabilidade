@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerdeNovo - Revolução Sustentável</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.7;
+            color: #333;
+        }
+        
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1920') center/cover fixed;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .hero h1 {
+            font-size: 64px;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+        }
+        
+        .hero p {
+            font-size: 26px;
+            margin-bottom: 40px;
+            max-width: 800px;
+        }
+        
+        .btn {
+            background: #27ae60;
+            color: white;
+            padding: 18px 45px;
+            border: none;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        
+        .btn:hover { transform: scale(1.05); }
+        
+        .secao {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .secao-problema {
+            background: linear-gradient(rgba(232, 248, 245, 0.93), rgba(232, 248, 245, 0.93)),
+                        url('https://images.unsplash.com/photo-1426604966848-d7adac402bff?q=80&w=1920') center/cover fixed;
+        }
+        
+        .secao-fundo {
+            background: linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)),
+                        url('https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?q=80&w=1920') center/cover fixed;
+        }
+        
+        .secao h2 {
+            font-size: 42px;
+            color: #1e8449;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .secao p {
+            font-size: 18px;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px auto;
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        
+        .card:hover { transform: translateY(-10px); }
+        
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .card h3 { 
+            color: #27ae60; 
+            margin-bottom: 15px; 
+            font-size: 24px;
+        }
+        
+        .problema-solucao {
+            background: white;
+            padding: 40px;
+            border-left: 5px solid #e74c3c;
+            margin: 40px 0;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .problema-solucao h4 { 
+            color: #e74c3c; 
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .problema-solucao img {
+            width: 100%;
+            max-width: 500px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+        
+        .problema-solucao p {
+            text-align: left;
+            font-size: 17px;
+            margin: 0;
+        }
+        
+        .solucao {
+            border-left: 5px solid #27ae60;
+            background: #e8f8f5;
+        }
+        
+        .solucao h4 { color: #27ae60; }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div>
+            <h1>VerdeNovo: Planeta em Transformação</h1>
+            <p>A crise climática é real. As soluções também. Descubra como você pode ser parte da revolução verde que já começou.</p>
+            <a href="#conteudo" class="btn">Explorar o Futuro</a>
+        </div>
+    </div>
+
+    <div class="secao secao-problema" id="conteudo">
+        <h2>Os 6 Maiores Desafios Ambientais de 2026</h2>
+        <p>Nosso planeta enfrenta uma crise múltipla. Entender cada problema é o primeiro passo para construir soluções reais e duradouras.</p>
+        
+        <div class="problema-solucao">
+            <h4>🌡️ Problema 1: Aquecimento Global Acelerado</h4>
+            <img src="https://images.unsplash.com/photo-1615092296061-e2ccfeb2f3d6?q=80&w=800" alt="Aquecimento Global">
+            <p>A temperatura média da Terra subiu 1.1°C desde 1880 e o ritmo está acelerando. A última década foi a mais quente já registrada. Geleiras na Groenlândia perdem 280 bilhões de toneladas de gelo por ano. O nível do mar subiu 20cm e pode subir mais 1 metro até 2100, ameaçando 600 milhões de pessoas em cidades costeiras. Ondas de calor mataram 70 mil pessoas na Europa em 2003 e eventos assim ficaram 5x mais frequentes. Se não zerarmos emissões até 2050, podemos travar um aquecimento de +3°C com colapso de ecossistemas inteiros.</p>
+        </div>
+        
+        <div class="problema-solucao solucao">
+            <h4>☀️ Solução 1: Transição Energética Radical</h4>
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=800" alt="Energia Solar">
+            <p>Energia solar e eólica já são as fontes mais baratas em 90% do mundo. O custo de painéis solares caiu 89% em 10 anos. Uma fazenda solar do tamanho da Espanha poderia abastecer o mundo inteiro. Baterias de lítio-ferro armazenam energia por 20 anos e custam 80% menos que em 2010. A Alemanha gerou 65% da sua energia de renováveis em 2025. A China instala mais painéis solares em 1 ano que os EUA em toda história. Com vontade política, podemos ter matriz 100% limpa até 2040 e criar 28 milhões de empregos verdes no processo.</p>
+        </div>
+
+        <div class="problema-solucao">
+            <h4>🗑️ Problema 2: Tsunami de Plástico</h4>
+            <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=800" alt="Poluição Plástica">
+            <p>Produzimos 400 milhões de toneladas de plástico por ano. 8 milhões vão pro oceano. Existe uma ilha de lixo no Pacífico do tamanho da França. Microplásticos foram encontrados no sangue de 80% das pessoas testadas, no leite materno e até na chuva. Peixes comem plástico e nós comemos os peixes. Tartarugas confundem sacolas com água-viva. Uma garrafa PET leva 450 anos pra se decompor. Se nada mudar, teremos mais plástico que peixe no mar até 2050. O plástico mata 1 milhão de aves marinhas e 100 mil mamíferos marinhos por ano.</p>
+        </div>
+
+        <div class="problema-solucao solucao">
+            <h4>♻️ Solução 2: Economia Circular Total</h4>
+            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=800" alt="Reciclagem">
+            <p>Bioplásticos de milho, cana e algas se decompõem em 180 dias e viram adubo. A empresa Notpla faz embalagens de alga que você pode comer. A Adidas vendeu 15 milhões de tênis feitos de plástico do oceano. A Loop vende produtos de marcas grandes em embalagens retornáveis. Reciclar 1 tonelada de plástico economiza 5.774 kWh de energia. A Suécia recicla 99% do lixo doméstico e importa lixo pra gerar energia. Se o mundo adotasse a economia circular, reduziríamos emissões em 39% e geraríamos $4.5 trilhões por ano. A solução é desenhar produtos que nunca virem lixo.</p>
+        </div>
+
+        <div class="problema-solucao">
+            <h4>🔥 Problema 3: Desmatamento e Perda de Biodiversidade</h4>
+            <img src="https://images.unsplash.com/photo-1562077981-4d7eafd44932?q=80&w=800" alt="Desmatamento">
+            <p>Perdemos 10 milhões de hectares de floresta por ano - 27 campos de futebol por minuto. A Amazônia perdeu 17% da sua área original. 1 milhão de espécies correm risco de extinção, ritmo 1000x maior que o natural. Cada árvore cortada libera o CO2 que guardou por 50 anos. Florestas regulam a chuva: sem Amazônia, o agro brasileiro quebra. 80% do desmatamento é pra criar pasto e soja pra ração animal. Incêndios florestais em 2025 emitiram mais CO2 que a Europa inteira. Sem polinizadores como abelhas, 75% da comida some. Estamos na 6ª extinção em massa da Terra.</p>
+        </div>
+
+        <div class="problema-solucao solucao">
+            <h4>🌳 Solução 3: Reflorestamento com Tecnologia</h4>
+            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=800" alt="Reflorestamento">
+            <p>Drones da BioCarbon plantam 400 mil sementes por dia com 80% de taxa de sucesso. A startup Dendra usa IA pra mapear onde plantar cada espécie. Satélites da Planet detectam desmatamento ilegal em 2 horas com precisão de 3 metros. O projeto Plant for the Planet já plantou 15 bilhões de árvores e mira em 1 trilhão até 2030. Florestas urbanas reduzem temperatura das cidades em 8°C. Uma árvore adulta absorve 22kg de CO2 por ano e produz oxigênio pra 2 pessoas. Agroflorestas misturam comida e floresta, produzindo 3x mais por hectare. Restaurar 350 milhões de hectares de floresta tiraria 1.7 gigatoneladas de CO2 da atmosfera.</p>
+        </div>
+    </div>
+
+    <div class="secao secao-fundo" id="solucoes">
+        <h2>5 Inovações Que Estão Salvando o Mundo</h2>
+        <p>Conheça as tecnologias e ideias que estão revolucionando nossa relação com o planeta</p>
+        
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=600" alt="Energia Solar">
+                <h3>SolTech: Energia Infinita</h3>
+                <p>Painéis solares de perovskita captam energia até em dias nublados com 47% de eficiência. Telhas solares da Tesla transformam qualquer telhado em usina. Uma casa com 20m² produz energia pra 1 ano. Parques solares flutuantes em represas não usam terra e reduzem evaporação em 70%.</p>
+            </div>
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=600" alt="Agricultura">
+                <h3>AgroSmart: Comida do Futuro</h3>
+                <p>Fazendas verticais da Plenty usam 95% menos água e produzem 390x mais comida por m². Carne cultivada em laboratório usa 99% menos terra e emite 96% menos gases. Sensores IoT reduzem agrotóxico em 80%. Agricultura regenerativa sequestra carbono no solo.</p>
+            </div>
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=600" alt="Carro Elétrico">
+                <h3>ElectroMove: Mobilidade Limpa</h3>
+                <p>Baterias de estado sólido carregam em 10 minutos e rodam 1000km. Ônibus elétricos da BYD reduziram poluição em 80% em Shenzhen. Scooters compartilhadas tiraram 3 milhões de carros das ruas. Hidrogênio verde vai revolucionar aviões e navios.</p>
+            </div>
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=600" alt="Captura de Carbono">
+                <h3>CarbonCapture: Limpando o Céu</h3>
+                <p>Máquinas da Climeworks sugam CO2 direto do ar e transformam em pedra. Algas modificadas capturam 400x mais carbono que árvores. Concreto que absorve CO2 está sendo usado em prédios. Plantar 1.2 trilhão de árvores neutralizaria 10 anos de emissões.</p>
+            </div>
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600" alt="Cidades Inteligentes">
+                <h3>SmartCities: Cidades Verdes</h3>
+                <p>Cingapura é 50% coberta por vegetação vertical. Copenhague será carbono neutro em 2025. Prédios de madeira sequestram carbono. Tinta que purifica o ar foi usada em 50km de estradas. Transporte público grátis aumentou uso em 60% em Luxemburgo.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="secao">
+        <h2>Seu Papel Nessa História</h2>
+        <p>Se 3.5% da população age, mudanças sistêmicas acontecem. Seja parte dos 3.5%.</p>
+        
+        <div class="cards">
+            <div class="card">
+                <h3>🏠 Em Casa: Impacto Imediato</h3>
+                <p>LED economiza 80% de energia. Desligar da tomada corta consumo fantasma de 10%. Banho de 5min economiza 90L de água. Compostar reduz lixo em 50%. Energia solar no telhado se paga em 4 anos. Geladeira eficiente economiza R$600/ano.</p>
+            </div>
+            
+            <div class="card">
+                <h3>🛒 No Consumo: Vote com a Carteira</h3>
+                <p>Segunda sem carne reduz pegada em 30%. Produto local emite 95% menos CO2 no transporte. Roupa de algodão orgânico usa 91% menos água. Eletrônico usado evita mineração de 800kg de terra. Cada R$1 em empresa sustentável é R$1 contra crise climática.</p>
+            </div>
+            
+            <div class="card">
+                <h3>📢 Na Sociedade: Seja a Mudança</h3>
+                <p>Compartilhar informação influencia 250 pessoas em média. Petição com 100 mil assinaturas muda leis. Mutirão de plantio cria florestas urbanas. Cobrar políticos em redes sociais funciona: 70% respondem. Jovem no conselho da empresa muda decisões. Seu voto define o clima de 2100.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>VerdeNovo 2026</strong> - Projeto desenvolvido para mostrar que tecnologia e natureza andam juntas</p>
+        <p>O futuro não é algo que acontece. É algo que criamos. Dados: IPCC 2023, ONU, NASA.</p>
+    </footer>
+</body>
+</html>
